@@ -1,6 +1,6 @@
 import pytest
 from src.models.connection.db_connection_handler import DbConnectionHandler
-from .user_repository import UsersRepository
+from .users_repository import UsersRepository
 
 @pytest.mark.skip(reason="Insert in DB")
 def test_users_repository():
