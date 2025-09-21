@@ -1,5 +1,5 @@
 from src.models.repositories.interfaces.users_repository import UsersRepositoryInterface
-from .Interfaces.user_finder import UserFinderInterface
+from .interfaces.user_finder import UserFinderInterface
 
 
 class UserFinder(UserFinderInterface):

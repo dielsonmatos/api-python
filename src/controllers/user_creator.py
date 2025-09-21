@@ -1,5 +1,5 @@
 from src.models.repositories.interfaces.users_repository import UsersRepositoryInterface
-from .Interfaces.user_creator import UserCreatorInterface
+from .interfaces.user_creator import UserCreatorInterface
 
 
 class UserCreator(UserCreatorInterface):
