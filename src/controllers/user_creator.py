@@ -1,6 +1,6 @@
 from src.models.repositories.interfaces.users_repository import UsersRepositoryInterface
 from .interfaces.user_creator import UserCreatorInterface
-
+from src.errors.error_types.http_bad_request import HttpBadRequestError
 
 class UserCreator(UserCreatorInterface):
     # Inversão da dependência - D SOLID
@@ -17,7 +17,7 @@ class UserCreator(UserCreatorInterface):
         if (not select_users or len(select_users) == 0):
             return
 
-        raise Exception("Usuário já cadastrado!")
+        raise HttpBadRequestError("Usuário já cadastrado!")
 
     def __create_new_user(self, person_name: str, age: int, height: float) -> None:
         # Outras atividades caso necessário

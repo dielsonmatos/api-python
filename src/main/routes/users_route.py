@@ -6,6 +6,7 @@ from src.main.composer.user_finder_composer import user_finder_composer
 
 user_routes_bp = Blueprint("user_routes", __name__)
 
+
 @user_routes_bp.route("/user", methods=["POST"])
 def registry_user():
     http_request = HttpRequest(body=request.json)
