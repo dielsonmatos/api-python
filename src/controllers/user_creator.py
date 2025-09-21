@@ -1,7 +1,8 @@
 from src.models.repositories.interfaces.users_repository import UsersRepositoryInterface
+from .Interfaces.user_creator import UserCreatorInterface
 
 
-class UserCreator:
+class UserCreator(UserCreatorInterface):
     # Inversão da dependência - D SOLID
     def __init__(self, users_repository: UsersRepositoryInterface):
         self.__users_repo = users_repository
